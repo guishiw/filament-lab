@@ -245,6 +245,48 @@ svg:not(.icon-sprite) {
   background: #ffffff;
 }
 
+.github-follow-btn {
+  text-decoration: none;
+  gap: 6px;
+  padding: 0 13px 0 11px;
+  background: linear-gradient(135deg, rgba(33, 52, 55, 0.86), rgba(45, 62, 74, 0.86));
+  border-color: rgba(227, 214, 173, 0.52);
+  color: #f6f4e9;
+  font-weight: 500;
+  box-shadow: 0 2px 12px rgba(15, 29, 34, 0.22);
+}
+
+.github-follow-btn svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.github-follow-btn .gh-follow-cta {
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: rgba(239, 240, 229, 0.92);
+  color: #263932;
+  font-size: 11px;
+  font-weight: 650;
+  letter-spacing: 0.02em;
+}
+
+.github-follow-btn .gh-handle {
+  font-size: 12px;
+  letter-spacing: 0.01em;
+}
+
+.github-follow-btn:hover {
+  background: linear-gradient(135deg, rgba(44, 68, 72, 0.96), rgba(58, 78, 92, 0.96));
+  border-color: rgba(244, 232, 194, 0.82);
+  transform: translateY(-1px);
+}
+
+.github-follow-btn:active {
+  transform: translateY(0);
+}
+
 .action-btn.ai-accent {
   background: linear-gradient(135deg, rgba(44, 73, 66, 0.85), rgba(61, 69, 96, 0.82));
   border-color: rgba(220, 212, 169, 0.48);
@@ -1136,6 +1178,9 @@ dialog h2 {
   }
   .pill-btn {
     padding: 0 9px;
+  }
+  .github-follow-btn .gh-handle {
+    display: none;
   }
   .dock-dialog {
     inset: auto 0 0;
