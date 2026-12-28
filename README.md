@@ -1,5 +1,7 @@
 # Filament Lab · Three.js 3D 布料模拟与丝袜物理实验室
 
+**简体中文** · [English](README.en.md)
+
 **[打开在线演示 · Live demo](https://guishiw.github.io/filament-lab/)** · 无需安装或 API Key · [本地运行](#本地运行)
 
 [![Filament Lab 实机演示：拖动百褶裙裙摆和丝袜，松手观察织物回弹 · Three.js cloth simulation](docs/demo.gif)](https://guishiw.github.io/filament-lab/)
