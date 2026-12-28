@@ -1,32 +1,40 @@
-# Filament Lab · Interactive 3D Cloth Simulation with Three.js
+<h1 align="center">Filament Lab</h1>
 
-[简体中文](README.md) · **English**
+<p align="center">
+  Interactive 3D cloth simulation with Three.js and WebGL<br>
+  <sub><a href="README.md">简体中文</a> · <strong>English</strong></sub>
+</p>
 
-**[Try the live demo](https://guishiw.github.io/filament-lab/)** · No installation or API key required · [Run locally](#run-locally)
+<p align="center">
+  <a href="https://guishiw.github.io/filament-lab/"><strong>▶ Live demo</strong></a> &nbsp;·&nbsp; <a href="#controls">Controls</a> &nbsp;·&nbsp; <a href="#features">Features</a> &nbsp;·&nbsp; <a href="#run-locally">Run locally</a> &nbsp;·&nbsp; <a href="#source-guide">Source guide</a>
+</p>
 
-[![Drag and release a pleated skirt, then stretch a stocking until it tears and see the run up close](docs/demo.gif)](https://guishiw.github.io/filament-lab/)
+<p align="center">
+  <a href="https://guishiw.github.io/filament-lab/"><img src="docs/demo.gif" width="768" alt="Drag and release a pleated skirt, then stretch a stocking until it tears and see the run up close"></a><br>
+  <sub>No installation or API key required</sub>
+</p>
+
+## Controls
 
 Pull the hem of the pleated skirt to one side and let go. Watch the folds settle under gravity and sway in the breeze. Then stretch a stocking to see the fabric thin, tear and develop a run.
-
-Filament Lab runs in your browser using Three.js and WebGL. It combines a spring mesh for the stockings with position-based dynamics (PBD) for the skirt. Custom GLSL shaders control how light catches the fibers as the fabric moves.
-
-## Try it in the browser
 
 The demo interface is in Chinese. If the controls guide appears, select **开始体验** (Start).
 
 | Action | Controls |
 | --- | --- |
-| Stretch the fabric | Drag a stocking or the edge of a tear, or hold Space and press an arrow key. |
+| Stretch the fabric | Drag a stocking or the edge of a tear, or hold <kbd>Space</kbd> and press an arrow key. |
 | Move the skirt | Drag the lower edge of the skirt sideways or up, then release. |
 | Rotate the view | Drag the background, right-drag, or use the arrow keys. |
 | Zoom from 1× to 8× | Scroll or pinch with two fingers. |
-| Pan | Drag with the middle mouse button or hold Alt while dragging. |
-| Undo a tear | Press Ctrl+Z or ⌘Z. |
-| Reset the scene | Press R. |
+| Pan | Drag with the middle mouse button or hold <kbd>Alt</kbd> while dragging. |
+| Undo a tear | Press <kbd>Ctrl+Z</kbd> or <kbd>⌘Z</kbd>. |
+| Reset the scene | Press <kbd>R</kbd>. |
 
 ## Features
 
 ### Fabric physics and rendering
+
+Filament Lab runs in your browser using Three.js and WebGL. It combines a spring mesh for the stockings with position-based dynamics (PBD) for the skirt. Custom GLSL shaders control how light catches the fibers as the fabric moves.
 
 - A 90 Hz spring simulation models local stretching and tearing. Pull near the hem to see the stocking push the skirt up.
 - The skirt responds to gravity, collisions and gusts of wind. The collision geometry adapts to the mannequin’s proportions.
@@ -45,7 +53,10 @@ Open **人物与图片** (Character & Images) to customize the scene.
 
 Open **AI 造型师** (AI Stylist) to build an outfit from a description or reference image.
 
-- **Text to outfit.** Describe a look in English or Chinese to adjust colors, fabrics, stocking denier, elasticity, lighting and wind. Try “A navy pleated skirt with a fine plaid pattern, sheer gray stockings and soft side lighting.”
+- **Text to outfit.** Describe a look in English or Chinese to adjust colors, fabrics, stocking denier, elasticity, lighting and wind.
+
+  > “A navy pleated skirt with a fine plaid pattern, sheer gray stockings and soft side lighting.”
+
 - **Reference images.** With a vision-capable model, upload a photo to match its palette and materials to the 3D scene.
 - **Seamless patterns.** Generate a repeating SVG pattern and apply it as a texture to either garment.
 
@@ -64,7 +75,7 @@ npm run dev
 
 Open the local URL printed by Vite in a browser with WebGL and hardware acceleration enabled.
 
-To build and preview the production version locally, run
+**Build and preview locally**
 
 ```bash
 npm run build
