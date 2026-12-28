@@ -4,7 +4,7 @@
 
 **[Try the live demo](https://guishiw.github.io/filament-lab/)** · No installation or API key required · [Run locally](#run-locally)
 
-[![Drag and release a pleated skirt, then stretch a stocking in Filament Lab](docs/demo.gif)](https://guishiw.github.io/filament-lab/)
+[![Drag and release a pleated skirt, then stretch a stocking until it tears and see the run up close](docs/demo.gif)](https://guishiw.github.io/filament-lab/)
 
 Pull the hem of the pleated skirt to one side and let go. Watch the folds settle under gravity and sway in the breeze. Then stretch a stocking to see the fabric thin, tear and develop a run.
 

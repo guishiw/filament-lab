@@ -4,7 +4,7 @@
 
 **[打开在线演示 · Live demo](https://guishiw.github.io/filament-lab/)** · 无需安装或 API Key · [本地运行](#本地运行)
 
-[![Filament Lab 实机演示：拖动百褶裙裙摆和丝袜，松手观察织物回弹 · Three.js cloth simulation](docs/demo.gif)](https://guishiw.github.io/filament-lab/)
+[![Filament Lab 实机演示：拖动百褶裙裙摆，拉伸丝袜至破裂并放大查看破洞与抽丝 · Three.js cloth simulation](docs/demo.gif)](https://guishiw.github.io/filament-lab/)
 
 在浏览器里拖动丝袜，观察织物从拉伸变薄到破裂抽丝的过程。捏住百褶裙下摆再松手，看褶皱如何随重力和微风摆动。拖动空白背景旋转视角，按 **R** 复原。
 
