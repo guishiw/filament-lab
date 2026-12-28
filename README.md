@@ -1,8 +1,16 @@
-# Filament Lab · 织物物理实验室
+# Filament Lab · Three.js 3D 布料模拟与丝袜物理实验室
 
-基于 Three.js + 自定义 GLSL 着色器 + Canvas 2D 程序化纹理 + Web Audio 合成的纯前端 3D 织物物理实验室，支持**自定义人物体型/肤质、自定义图片贴图/背景上传，以及多模型 AI 造型师（文生搭配、识图复刻、AI 生成无缝织物纹样）**。
+**[打开在线演示 · Live demo](https://guishiw.github.io/filament-lab/)** · 无需安装或 API Key · [本地运行](#本地运行)
 
-🌐 **在线 3D Demo**：https://guishiw.github.io/filament-lab/
+在浏览器里拖动丝袜，观察织物从拉伸变薄到破裂抽丝的过程。捏住百褶裙下摆再松手，看褶皱如何随重力和微风摆动。拖动空白背景旋转视角，按 **R** 复原。
+
+Filament Lab is an interactive **Three.js cloth simulation** running in WebGL. Stretch and tear stockings, or drag the hem of a pleated skirt to see position-based dynamics (PBD) in action. Custom GLSL shaders render the fabric as it moves.
+
+| 想研究的效果 | 实现代码 |
+| --- | --- |
+| 丝袜拉伸、抽丝与裙摆碰撞 | [弹簧网格与 PBD 布料解算](src/physics.js) |
+| 织物高光、透光与纹理 | [GLSL 着色器](src/shaders.js) · [程序化贴图](src/textiles.js) |
+| 用文字或参考图生成搭配 | [AI 造型师与离线纹样生成](src/ai.js) |
 
 ## 核心能力
 
