@@ -2,6 +2,8 @@
 
 **[打开在线演示 · Live demo](https://guishiw.github.io/filament-lab/)** · 无需安装或 API Key · [本地运行](#本地运行)
 
+[![Filament Lab 实机演示：拖动百褶裙裙摆和丝袜，松手观察织物回弹 · Three.js cloth simulation](docs/demo.gif)](https://guishiw.github.io/filament-lab/)
+
 在浏览器里拖动丝袜，观察织物从拉伸变薄到破裂抽丝的过程。捏住百褶裙下摆再松手，看褶皱如何随重力和微风摆动。拖动空白背景旋转视角，按 **R** 复原。
 
 Filament Lab is an interactive **Three.js cloth simulation** running in WebGL. Stretch and tear stockings, or drag the hem of a pleated skirt to see position-based dynamics (PBD) in action. Custom GLSL shaders render the fabric as it moves.
