@@ -1,7 +1,7 @@
-<h1 align="center">Filament Lab</h1>
+<h1 align="center">Filament Lab — Interactive 3D Stocking Simulator</h1>
 
 <p align="center">
-  Interactive 3D cloth simulation with Three.js and WebGL<br>
+  Stretch, tear and customize virtual stockings with real-time fabric physics. Play directly in your browser.<br>
   <sub><a href="README.md">简体中文</a> · <strong>English</strong></sub>
 </p>
 
